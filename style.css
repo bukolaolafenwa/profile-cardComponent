@@ -1,0 +1,111 @@
+/* 
+.kumbh-sans-<uniquifier> {
+  font-family: "Kumbh Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "YOPQ" 300;
+} */
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    font-family: "Kumbh Sans", sans-serif;;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    background-color: hsl(185, 75%, 39%);
+    background-image: url(./images/bg-pattern-top.svg), url(./images/bg-pattern-bottom.svg);
+    background-repeat: no-repeat, no-repeat;
+    background-size: cover;
+    background-position: -655px -800px, 550px 280px;
+}
+
+section{
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.prof{
+    background-color: white;
+}
+
+.prof img{
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    
+}
+
+.curve{
+    border-radius: 50px;
+    position: relative;
+}
+.curve img{
+    border-radius: 70px;
+    border: 5px solid white;
+    position: absolute;
+    top: -55px;
+    right: -50px;
+}
+
+.vic{
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    align-items: center;
+    justify-content: center;
+    padding-top: 70px;
+}
+
+.london{
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 30px;
+}
+
+.row{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
+
+.row p{
+    letter-spacing: 2px;
+}
+
+h2, h3{
+    color: hsl(229, 23%, 23%);
+}
+
+hr{
+    width: 350px;
+    opacity: 0.5;
+}
+
+
+
+
+
+
+
+
+
+
+
+
